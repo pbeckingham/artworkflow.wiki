@@ -1,3 +1,3 @@
 Welcome to the artworkflow wiki!
 
-[Design](url)
+A overview of the [Design](url).
