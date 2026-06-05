@@ -1,4 +1,4 @@
-ArtWorkFlow Design
+# ArtWorkFlow Design
 
 ArtWorkFlow is a utility that manipulates two primary objects, Painting and Exhibition. The Painting object represents individual works with metadata, and the Exhibition object represents a show with associated deadlines, events, submissions, acceptances and awards.
 
@@ -13,3 +13,13 @@ With entered data for both Paintings and Exhibitions, some interesting and usefu
 * Kanban report
 
 All data to be stored in readable text files.
+
+## Features
+
+### DOM
+
+DOM support is intended for the creation of third party scripts and reports. DOM addresses yield string outputs as the only form of marshalling, and the supported addresses are:
+
+* dom.<id>.<meta>
+* dom.<id>.[start|end|varnish|action].[year|month|day|age]
+* dom.[all|inventory|sold|gifted|abandoned|destroyed|wip].[ids|count]
