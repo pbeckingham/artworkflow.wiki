@@ -20,6 +20,6 @@ All data to be stored in readable text files.
 
 DOM support is intended for the creation of third party scripts and reports. DOM addresses yield string outputs as the only form of marshalling, and the supported addresses are:
 
-* dom.<id>.<meta>
-* dom.<id>.[start|end|varnish|action].[year|month|day|age]
+* dom.\<id\>.\<meta\>
+* dom.\<id\>.[start|end|varnish|action].[year|month|day|age]
 * dom.[all|inventory|sold|gifted|abandoned|destroyed|wip].[ids|count]
