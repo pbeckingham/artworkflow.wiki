@@ -23,3 +23,4 @@ DOM support is intended for the creation of third party scripts and reports. DOM
 * dom.\<id\>.\<meta\>
 * dom.\<id\>.[start|end|varnish|action].[year|month|day|age]
 * dom.[all|inventory|sold|gifted|abandoned|destroyed|wip].[ids|count]
+* dom.rc.\<name\>
