@@ -20,17 +20,21 @@ All data to be stored in readable text files.
 
 DOM support is intended for the creation of third party scripts and reports. DOM addresses yield string outputs as the only form of marshalling, and the supported addresses are:
 
-* dom.newid
-* dom.\<id\>.\<meta\>
-* dom.\<id\>.\<date\>.[year|month|day|age]
+* dom.painting.next
+* dom.exhibition.next
+* dom.[\<id\>|\<eid\>].\<meta\>
+* dom.[\<id\>|\<eid\>].\<date\>.[year|month|day|age]
 * dom.[all|inventory|sold|gifted|abandoned|destroyed|wip].[ids|count]
 * dom.config.\<name\>
 
 ### Configuration
 
-All configuration is Lua:
+All configuration is the Lua state in:
     ~/.config/artworkflow/config.lua
 
 ### Extensions
 
-All extensions and overrides are Lua functions. Register a function with any name but the correct signature, to enable the capability.
+All extensions and overrides are Lua functions in:
+    ~/.config/artworkflow/config.lua
+
+Register a function with any name and the correct signature, to the appropriate feature, to enable the capability.
