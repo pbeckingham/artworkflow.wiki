@@ -22,10 +22,15 @@ DOM support is intended for the creation of third party scripts and reports. DOM
 
 * dom.newid
 * dom.\<id\>.\<meta\>
-* dom.\<id\>.[start|end|varnish|action].[year|month|day|age]
+* dom.\<id\>.\<date\>.[year|month|day|age]
 * dom.[all|inventory|sold|gifted|abandoned|destroyed|wip].[ids|count]
 * dom.config.\<name\>
 
-### Lua
+### Configuration
 
-All configuration is handled by Lua. Lua functions, registered in the configuration are automatically called. This is the extension mechanism.
+All configuration is Lua:
+    ~/.config/artworkflow/config.lua
+
+### Extensions
+
+All extensions and overrides are Lua functions. Register a function with any name but the correct signature, to enable the capability.
