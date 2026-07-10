@@ -37,4 +37,11 @@ All configuration is the Lua state in:
 All extensions and overrides are Lua functions in:
     ~/.config/artworkflow/config.lua
 
-Register a function with any name and the correct signature, to the appropriate feature, to enable the capability.
+To enable an extension, create a Lua function of the appropriate name and signature.
+
+### API
+
+Artworkflow supports an API in the form of Lua functions that may be used. Those include:
+
+* apiGetVersion
+* apiGet
