@@ -35,6 +35,7 @@ All configuration is the Lua state in:
 ### Extensions
 
 All extensions and overrides are Lua functions in:
+
     ~/.config/artworkflow/config.lua
 
 To enable an extension, create a Lua function of the appropriate name and signature.
