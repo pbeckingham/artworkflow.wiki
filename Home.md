@@ -1,4 +1,4 @@
 Welcome to the artworkflow wiki!
 
-An overview of the [Design](url).
-Command [usage](url).
+An overview of the [Design](design_page).
+Command [usage](usage_page).
